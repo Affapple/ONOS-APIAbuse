@@ -1,0 +1,9 @@
+== C3/S2/3 2026-11-23T10:10:29-08:00
+L: python3 /home/mininet/project/scenarios/l_legit.py --target gw --user t2-op --password t2-op-pw --duration 150 --out /home/mininet/project/results/C3/S2/3/L.csv
+S2: python3 /home/mininet/project/scenarios/s2_churn.py --target gw --user t1-op --password t1-op-pw --duration 60 --out /home/mininet/project/results/C3/S2/3/S2.csv
+waiting for /tmp/sdn-onos.lock
+settle: {"stable": true, "seconds": 22.0, "threshold": 8.0, "cpuLast10": 6.81, "cpuPrev10": 6.51}
+S2 exit 0
+L exit 0
+valid
+== restore default VM state

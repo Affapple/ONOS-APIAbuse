@@ -1,0 +1,137 @@
+{
+ "attackWindow": [
+  1795985654.844,
+  1795985714.844
+ ],
+ "build": {
+  "deployedAt": "2026-11-29T20:50:42+01:00",
+  "gitCommit": "3f5382303eca277f6be52d98b10961c173aaebd4",
+  "gitDirty": true,
+  "laptopOarMd5": "b2020a3e90469a6ab849159137767a9c"
+ },
+ "commands": {
+  "L": "python3 /home/mininet/project/scenarios/l_legit.py --target gw --user t2-op --password t2-op-pw --duration 150 --out /home/mininet/project/results/C2/S4/2/L.csv",
+  "S4": "python3 /home/mininet/project/scenarios/s4_cross_tenant.py --target gw --user t1-op --password t1-op-pw --duration 60 --out /home/mininet/project/results/C2/S4/2/S4.csv"
+ },
+ "config": "C2",
+ "duration": 120.0,
+ "exitCodes": {
+  "L": 0,
+  "S4": 0
+ },
+ "gatewayConfig": {
+  "config": "C2",
+  "effective": {
+   "adaptiveEnabled": false,
+   "mode": "adaptive",
+   "quotaEnabled": false
+  },
+  "readBack": {
+   "aclEnabled": "true",
+   "adaptiveEnabled": "false",
+   "churnLimit": "200",
+   "churnWindowSeconds": "60",
+   "conflictEnabled": "false",
+   "cooldown": "30",
+   "cooldownMax": "960",
+   "fixedEffect": "rate",
+   "fixedPenalty": "60",
+   "fixedRateFactor": "0.1",
+   "level1Threshold": "10.0",
+   "level2Threshold": "25.0",
+   "level3Threshold": "50.0",
+   "maxBatchSize": "50",
+   "maxBodyBytes": "65536",
+   "maxFlowsPerTenant": "100",
+   "maxFlowsPerTenantPerDevice": "40",
+   "maxIntentsPerTenant": "20",
+   "maxPriority": "30000",
+   "maxTimeout": "300",
+   "minPriority": "100",
+   "proxyBaseUrl": "http://127.0.0.1:8181/onos/v1/",
+   "quotaEnabled": "false",
+   "rateLimitBurst": "20",
+   "rateLimitEnabled": "false",
+   "rateLimitRps": "10.0",
+   "restrictedRateFactor": "0.5",
+   "scoreHalfLife": "60.0",
+   "serviceAccountPassword": "gw-svc-pw",
+   "throttleMode": "adaptive",
+   "validationEnabled": "false",
+   "weightAcl": "3.0",
+   "weightConflict": "5.0",
+   "weightQuota": "2.0",
+   "weightRateLimit": "1.0",
+   "weightValidation": "3.0"
+  }
+ },
+ "hostLoad": {
+  "loadavgEnd": [
+   0.06,
+   0.59,
+   0.81
+  ],
+  "loadavgStart": [
+   0.45,
+   0.89,
+   0.93
+  ],
+  "vmBusyPct": 14.2,
+  "vmStealPct": 0.0
+ },
+ "invalidReasons": [],
+ "rep": "2",
+ "scenario": "S4",
+ "settle": {
+  "cpuLast10": 7.85,
+  "cpuPrev10": 9.07,
+  "seconds": 20.1,
+  "stable": true,
+  "threshold": 8.0
+ },
+ "state": {
+  "post": {
+   "apps": {
+    "lu.uni.sdn.api_gateway": "ACTIVE",
+    "lu.uni.sdn.southbound_mac_extractor": "INSTALLED",
+    "org.onosproject.fwd": "ACTIVE",
+    "org.onosproject.proxyarp": "INSTALLED"
+   },
+   "containerStartedAt": "2026-11-29T20:52:18.676550349Z",
+   "gateway": {
+    "oarMd5": "b2020a3e90469a6ab849159137767a9c",
+    "state": "ACTIVE",
+    "version": "1.0.SNAPSHOT"
+   }
+  },
+  "pre": {
+   "apps": {
+    "lu.uni.sdn.api_gateway": "ACTIVE",
+    "lu.uni.sdn.southbound_mac_extractor": "INSTALLED",
+    "org.onosproject.fwd": "ACTIVE",
+    "org.onosproject.proxyarp": "INSTALLED"
+   },
+   "containerStartedAt": "2026-11-29T20:52:18.676550349Z",
+   "gateway": {
+    "oarMd5": "b2020a3e90469a6ab849159137767a9c",
+    "state": "ACTIVE",
+    "version": "1.0.SNAPSHOT"
+   }
+  }
+ },
+ "t0": 1795985624.844,
+ "target": "gw",
+ "timestamps": {
+  "ts_L_end": 1795985745.373,
+  "ts_L_start": 1795985594.777,
+  "ts_S4_end": 1795985715.097,
+  "ts_S4_start": 1795985654.876,
+  "ts_collectors_stop": 1795985746.926,
+  "ts_configured": 1795985571.418,
+  "ts_lock": 1795985528.017,
+  "ts_run_end": 1795985745.379,
+  "ts_settled": 1795985591.573
+ },
+ "valid": true,
+ "warnings": []
+}

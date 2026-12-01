@@ -1,0 +1,10 @@
+config=C3
+scenario=S3
+rep=3
+target=gw
+duration=120
+cmd_L=python3 /home/mininet/project/scenarios/l_legit.py --target gw --user t2-op --password t2-op-pw --duration 150 --out /home/mininet/project/results/C3/S3/3/L.csv
+cmd_S3=python3 /home/mininet/project/scenarios/s3_semantic.py --target gw --user t1-op --password t1-op-pw --duration 60 --out /home/mininet/project/results/C3/S3/3/S3.csv
+ts_lock=1795458183.877
+ts_collectors_stop=1795458241.114
+invalid=;config.sh failed

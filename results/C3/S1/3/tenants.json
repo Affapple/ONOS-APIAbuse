@@ -1,0 +1,213 @@
+{
+ "tenants": {
+  "t1": {
+   "appId": "lu.uni.sdn.gw.t1",
+   "conflicts": {},
+   "lastConflict": null,
+   "quotaEnabled": true,
+   "quotas": {
+    "churnLimit": 200,
+    "churnWindowSeconds": 60,
+    "maxFlowsPerTenant": 100,
+    "maxFlowsPerTenantPerDevice": 40,
+    "maxIntentsPerTenant": 20
+   },
+   "throttle": {
+    "adaptiveEnabled": true,
+    "cooldownEntries": 1,
+    "cooldownRemaining": 0,
+    "fixedEffect": "rate",
+    "fixedRemaining": 0,
+    "history": [
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 35.2,
+      "secondsAgo": 83.4,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 36.2,
+      "secondsAgo": 83.4,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 37.15,
+      "secondsAgo": 83.3,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 38.0,
+      "secondsAgo": 82.9,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 38.91,
+      "secondsAgo": 82.7,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 39.81,
+      "secondsAgo": 82.5,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 40.65,
+      "secondsAgo": 82.1,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 41.54,
+      "secondsAgo": 81.9,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 42.43,
+      "secondsAgo": 81.7,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 42.66,
+      "secondsAgo": 80.1,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 43.47,
+      "secondsAgo": 79.7,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 44.35,
+      "secondsAgo": 79.5,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 45.17,
+      "secondsAgo": 79.1,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 46.05,
+      "secondsAgo": 78.9,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 46.2,
+      "secondsAgo": 77.3,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 46.9,
+      "secondsAgo": 76.7,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 47.78,
+      "secondsAgo": 76.5,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 48.25,
+      "secondsAgo": 75.5,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 2,
+      "reason": "rate_limited",
+      "scoreAfter": 49.24,
+      "secondsAgo": 75.5,
+      "weight": 1.0
+     },
+     {
+      "levelAfter": 3,
+      "reason": "rate_limited",
+      "scoreAfter": 50.24,
+      "secondsAgo": 75.5,
+      "weight": 1.0
+     }
+    ],
+    "level": 2,
+    "mode": "adaptive",
+    "rateFactor": 0.5,
+    "score": 21.0
+   },
+   "usage": {
+    "churn": 0,
+    "directFlows": 0,
+    "estimatedIntentFlows": 0,
+    "flows": 0,
+    "intentFlows": 0,
+    "intents": 0,
+    "perDevice": {}
+   }
+  },
+  "t2": {
+   "appId": "lu.uni.sdn.gw.t2",
+   "conflicts": {},
+   "lastConflict": null,
+   "quotaEnabled": true,
+   "quotas": {
+    "churnLimit": 200,
+    "churnWindowSeconds": 60,
+    "maxFlowsPerTenant": 100,
+    "maxFlowsPerTenantPerDevice": 40,
+    "maxIntentsPerTenant": 20
+   },
+   "throttle": {
+    "adaptiveEnabled": true,
+    "cooldownEntries": 0,
+    "cooldownRemaining": 0,
+    "fixedEffect": "rate",
+    "fixedRemaining": 0,
+    "history": [],
+    "level": 0,
+    "mode": "adaptive",
+    "rateFactor": 1.0,
+    "score": 0.0
+   },
+   "usage": {
+    "churn": 8,
+    "directFlows": 0,
+    "estimatedIntentFlows": 0,
+    "flows": 0,
+    "intentFlows": 0,
+    "intents": 0,
+    "perDevice": {}
+   }
+  }
+ }
+}
